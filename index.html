@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кіберспортивна академія</title>
+</head>
+<body>
+
+    <header>
+        <h1>Вітаємо в Кіберспортивній академії "CyberTitans"</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="teams.html">Команди та таблиця</a></li>
+                <li><a href="media.html">Відеоогляди</a></li>
+                <li><a href="#register">Реєстрація на турнір</a></li> </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="about">
+            <h2>Про академію</h2>
+            
+            <p>Наша академія &mdash; це <strong>провідний</strong> центр підготовки майбутніх зірок кіберспорту. Ми <em>фокусуємося</em> на дисципліні, стратегії та командній грі.</p>
+            <p>Наші випускники <mark>вже</mark> перемагають на міжнародних аренах!</p>
+            
+            <blockquote>
+                <p>"Тренування тут повністю змінили мій підхід до гри. Я вдячний тренерам за їхній внесок."</p>
+                <cite>— Капітан команди "Shadows"</cite>
+            </blockquote>
+        </section>
+
+        <article>
+            <h3>Останні новини</h3>
+            <p>Наша головна команда "Tytans" здобула перемогу на національному фіналі!</p>
+            <p>Опубліковано: <time datetime="2025-11-12">12 листопада 2025</time></p>
+            
+            <figure>
+                
+                <img src="https://images.pexels.com/photos/7915222/pexels-photo-7915222.jpeg" 
+                     alt="Команда CyberTitans святкує перемогу на турнірі" 
+                     title="Перемога CyberTitans 2025" 
+                     width="600" 
+                     height="400">
+                <figcaption>Момент тріумфу нашої команди.</figcaption>
+            </figure>
+        </article>
+
+        <section id="register"> <h2>Реєстрація на зимовий кубок</h2>
+            
+            <form action="/submit-registration" method="post">
+                <fieldset>
+                    <legend>Дані гравця</legend>
+                    
+                    <label for="nickname">Ігровий нікнейм:</label>
+                    <input type="text" id="nickname" name="nickname" 
+                           placeholder="Напр: 'CyberSniper'" 
+                           required 
+                           pattern="[A-Za-z0-9_]{3,16}">
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" 
+                           placeholder="example@gmail.com" 
+                           required>
+                           
+                    <label for="age">Вік:</label>
+                    <input type="number" id="age" name="age" 
+                           required 
+                           min="16" 
+                           max="99">
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Деталі заявки</legend>
+                    
+                    <label for="game">Оберіть дисципліну:</label>
+                    <select id="game" name="game" required>
+                        <option value="">-- Будь ласка, оберіть --</option>
+                        <option value="cs2">Counter-Strike 2</option>
+                        <option value="dota2">Dota 2</option>
+                        <option value="valorant">Valorant</option>
+                    </select>
+                    
+                    <label for="experience">Ваш досвід (години):</label>
+                    <input type="range" id="experience" name="experience" min="100" max="10000" step="100">
+
+                    <label for="comments">Чому саме ви?</label>
+                    <textarea id="comments" name="comments" rows="5" cols="50" 
+                              placeholder="Розкажіть коротко про свої досягнення..."></textarea>
+                </fieldset>
+                
+                <input type="submit" value="Відправити заявку">
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <address>
+            <p>Зв'яжіться з нами для партнерства:</p>
+            Email: <a href="mailto:contact@cybertitans.ua">contact@cybertitans.ua</a><br>
+            Телефон: <a href="tel:+380991234567">+38 (099) 123-45-67</a><br>
+            Адреса: м. Київ, вул. Кібернетична, 1
+        </address>
+        
+        <p>Автор: Студент Петренко В.О.</p>
+        <p>&copy; 2025 Кіберспортивна академія "CyberTitans". Всі права захищено.</p>
+    </footer>
+
+</body>
+</html>
