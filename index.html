@@ -3,96 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Кіберспортивна академія</title>
+    <title>Світ Dota 2 - Головна</title>
 </head>
 <body>
 
     <header>
-        <h1>Вітаємо в Кіберспортивній академії "CyberTitans"</h1>
+        <h1>Вітаємо на фан-порталі Dota 2</h1>
         
         <nav>
             <ul>
                 <li><a href="index.html">Головна</a></li>
-                <li><a href="teams.html">Команди та таблиця</a></li>
-                <li><a href="media.html">Відеоогляди</a></li>
-                <li><a href="#register">Реєстрація на турнір</a></li> </ul>
+                <li><a href="heroes.html">Герої та Ролі</a></li>
+                <li><a href="media.html">Медіа</a></li>
+                <li><a href="#find-team">Знайти команду</a></li> </ul>
         </nav>
     </header>
 
     <main>
         
         <section id="about">
-            <h2>Про академію</h2>
+            <h2>Що таке Dota 2?</h2>
             
-            <p>Наша академія &mdash; це <strong>провідний</strong> центр підготовки майбутніх зірок кіберспорту. Ми <em>фокусуємося</em> на дисципліні, стратегії та командній грі.</p>
-            <p>Наші випускники <mark>вже</mark> перемагають на міжнародних аренах!</p>
+            <p><strong>Dota 2</strong> &mdash; це складна <em>багатокористувацька</em> стратегічна гра (MOBA), де дві команди по п'ять гравців борються за знищення головної будівлі супротивника, відомої як "Ancient" (Древній).</p>
+            <p><mark>Кожен матч унікальний</mark> завдяки величезному вибору героїв та предметів.</p>
             
             <blockquote>
-                <p>"Тренування тут повністю змінили мій підхід до гри. Я вдячний тренерам за їхній внесок."</p>
-                <cite>— Капітан команди "Shadows"</cite>
+                <p>"Dota — це гра безкінечних можливостей та навчання. Ви ніколи не перестаєте вдосконалюватися."</p>
+                <cite>— Johan "N0tail" Sundstein, 2-разовий чемпіон The International</cite>
             </blockquote>
         </section>
 
         <article>
-            <h3>Останні новини</h3>
-            <p>Наша головна команда "Tytans" здобула перемогу на національному фіналі!</p>
+            <h3>Новини: The International 2025</h3>
+            <p>Призовий фонд головного турніру року знову б'є рекорди! Підготовка до кваліфікацій вже почалася.</p>
             <p>Опубліковано: <time datetime="2025-11-12">12 листопада 2025</time></p>
             
             <figure>
                 
-                <img src="https://images.pexels.com/photos/7915222/pexels-photo-7915222.jpeg" 
-                     alt="Команда CyberTitans святкує перемогу на турнірі" 
-                     title="Перемога CyberTitans 2025" 
+                <img src="https://images.pexels.com/photos/13590520/pexels-photo-13590520.jpeg" 
+                     alt="Скріншот битви в грі Dota 2" 
+                     title="Командна битва 5 на 5" 
                      width="600" 
                      height="400">
-                <figcaption>Момент тріумфу нашої команди.</figcaption>
+                <figcaption>Типова командна битва біля річки.</figcaption>
             </figure>
         </article>
 
-        <section id="register"> <h2>Реєстрація на зимовий кубок</h2>
+        <section id="find-team"> <h2>Анкета для пошуку команди</h2>
             
-            <form action="/submit-registration" method="post">
+            <form action="/submit-form" method="post">
                 <fieldset>
-                    <legend>Дані гравця</legend>
+                    <legend>Ваш ігровий профіль</legend>
                     
-                    <label for="nickname">Ігровий нікнейм:</label>
+                    <label for="nickname">Нікнейм:</label>
                     <input type="text" id="nickname" name="nickname" 
-                           placeholder="Напр: 'CyberSniper'" 
+                           placeholder="Ваш нік у Steam" 
                            required 
                            pattern="[A-Za-z0-9_]{3,16}">
                     
-                    <label for="email">Email:</label>
+                    <label for="email">Email для зв'язку:</label>
                     <input type="email" id="email" name="email" 
                            placeholder="example@gmail.com" 
                            required>
                            
-                    <label for="age">Вік:</label>
-                    <input type="number" id="age" name="age" 
+                    <label for="mmr">Ваш MMR (рейтинг):</label>
+                    <input type="number" id="mmr" name="mmr" 
                            required 
-                           min="16" 
-                           max="99">
+                           min="1" 
+                           max="12000">
                 </fieldset>
                 
                 <fieldset>
-                    <legend>Деталі заявки</legend>
+                    <legend>Кого ви шукаєте?</legend>
                     
-                    <label for="game">Оберіть дисципліну:</label>
-                    <select id="game" name="game" required>
-                        <option value="">-- Будь ласка, оберіть --</option>
-                        <option value="cs2">Counter-Strike 2</option>
-                        <option value="dota2">Dota 2</option>
-                        <option value="valorant">Valorant</option>
+                    <label for="role">Бажана роль:</label>
+                    <select id="role" name="role" required>
+                        <option value="">-- Оберіть роль --</option>
+                        <option value="carry">1. Carry</option>
+                        <option value="mid">2. Midlaner</option>
+                        <option value="offlane">3. Offlaner</option>
+                        <option value="support4">4. Soft Support</option>
+                        <option value="support5">5. Hard Support</option>
                     </select>
-                    
-                    <label for="experience">Ваш досвід (години):</label>
-                    <input type="range" id="experience" name="experience" min="100" max="10000" step="100">
 
-                    <label for="comments">Чому саме ви?</label>
+                    <label for="comments">Про себе (час гри, цілі):</label>
                     <textarea id="comments" name="comments" rows="5" cols="50" 
-                              placeholder="Розкажіть коротко про свої досягнення..."></textarea>
+                              placeholder="Граю вечорами, шукаю команду для турнірів..."></textarea>
                 </fieldset>
                 
-                <input type="submit" value="Відправити заявку">
+                <input type="submit" value="Надіслати анкету">
             </form>
         </section>
 
@@ -100,14 +99,13 @@
 
     <footer>
         <address>
-            <p>Зв'яжіться з нами для партнерства:</p>
-            Email: <a href="mailto:contact@cybertitans.ua">contact@cybertitans.ua</a><br>
-            Телефон: <a href="tel:+380991234567">+38 (099) 123-45-67</a><br>
-            Адреса: м. Київ, вул. Кібернетична, 1
+            <p>Зв'язок з адміністрацією порталу:</p>
+            Email: <a href="mailto:admin@dota2ua.com">admin@dota2ua.com</a><br>
+            Телефон (Тех. підтримка): <a href="tel:+380990000000">+38 (099) 000-00-00</a>
         </address>
         
-        <p>Автор: Студент Петренко В.О.</p>
-        <p>&copy; 2025 Кіберспортивна академія "CyberTitans". Всі права захищено.</p>
+        <p>Портал створено спільнотою фанатів.</p>
+        <p>&copy; 2025 Dota 2 UA Fan Hub. Valve та Dota 2 є торговими марками Valve Corporation.</p>
     </footer>
 
 </body>
